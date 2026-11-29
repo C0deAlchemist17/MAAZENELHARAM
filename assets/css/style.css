@@ -1778,19 +1778,25 @@ html {
   font-weight: 800;
 }
 
-/* Navbar — spread items across the full header width */
+/* Navbar — links grouped in the center, logo & button on the sides */
 .navbar {
   flex: 1 1 auto;
+  display: flex;
+  justify-content: center;
 }
 
 .navbar ul {
-  width: 100%;
-  justify-content: space-between;
+  width: auto;
+  justify-content: center;
+}
+
+.navbar li {
+  margin: 0 4px;
 }
 
 .navbar a,
 .navbar a:focus {
-  padding: 10px 12px;
+  padding: 10px 14px;
 }
 
 /* Mobile header — logo on one side, language button centered, menu icon on the other */
@@ -2198,5 +2204,13 @@ a:focus-visible {
 @media (min-width: 1200px) {
   .container {
     max-width: 1560px;
+  }
+}
+
+/* Smaller logo text on mobile so it doesn't collide with the button */
+@media (max-width: 991px) {
+  #header .logo {
+    font-size: 17px;
+    padding: 4px 10px;
   }
 }
