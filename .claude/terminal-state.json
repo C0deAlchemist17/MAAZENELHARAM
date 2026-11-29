@@ -1,0 +1,10 @@
+{
+  "event": "Stop",
+  "state": "idle",
+  "session_id": "clever-crowley",
+  "permission_mode": "default",
+  "tool_name": "",
+  "claude_port": 0,
+  "approval_transition": "to_progress",
+  "timestamp": 1795959707
+}

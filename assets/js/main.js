@@ -185,19 +185,19 @@
     breakpoints: {
       320: {
         slidesPerView: 2,
-        spaceBetween: 40
+        spaceBetween: 60
       },
       480: {
         slidesPerView: 3,
-        spaceBetween: 60
+        spaceBetween: 90
       },
       640: {
         slidesPerView: 4,
-        spaceBetween: 80
+        spaceBetween: 130
       },
       992: {
         slidesPerView: 6,
-        spaceBetween: 120
+        spaceBetween: 180
       }
     }
   });
