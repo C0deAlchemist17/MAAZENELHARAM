@@ -2380,3 +2380,37 @@ a:focus-visible {
     height: 150px;
   }
 }
+
+/* About section — larger type & roomier spacing (Arabic) */
+#about .content h3 {
+  font-size: 34px;
+  margin-bottom: 20px;
+}
+
+#about .content h4 {
+  font-size: 24px;
+  margin: 30px 0 16px;
+}
+
+#about .content p,
+#about .content .fst-italic {
+  font-size: 19px;
+  line-height: 2.1;
+  margin-bottom: 22px;
+}
+
+#about .content ul li {
+  font-size: 18px;
+  line-height: 2;
+  padding-bottom: 16px;
+}
+
+#about .content ul i {
+  font-size: 22px;
+  top: 2px;
+}
+
+#about .content p:last-child {
+  margin-top: 26px;
+  font-weight: 600;
+}
