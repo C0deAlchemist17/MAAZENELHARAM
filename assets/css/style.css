@@ -2298,53 +2298,51 @@ a:focus-visible {
   box-shadow: 0 16px 40px rgba(255, 196, 81, 0.18);
 }
 
-/* Floating contact buttons — call & WhatsApp */
-.float-contact {
-  position: fixed;
-  bottom: 70px;
-  right: 15px;
-  z-index: 996;
+/* Contact action buttons inside the contact section */
+.contact-actions {
   display: flex;
-  flex-direction: column;
-  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 40px;
 }
 
-.float-btn {
+.contact-btn {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  height: 44px;
-  padding: 0 16px;
-  border-radius: 22px;
-  font-size: 13px;
+  gap: 10px;
+  height: 52px;
+  padding: 0 26px;
+  border-radius: 26px;
+  font-size: 15px;
   font-weight: 600;
   letter-spacing: 0.3px;
   color: #fff;
   white-space: nowrap;
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.22);
   transition: transform .3s ease, box-shadow .3s ease;
 }
 
-.float-btn i {
-  font-size: 20px;
+.contact-btn i {
+  font-size: 22px;
   line-height: 1;
 }
 
-.float-btn:hover {
-  transform: translateY(-4px) scale(1.06);
+.contact-btn:hover {
+  transform: translateY(-4px);
   color: #fff;
-  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.38);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.3);
 }
 
-.float-call {
+.contact-call {
   background: #ffc451;
   color: #151515;
 }
 
-.float-call:hover {
+.contact-call:hover {
   color: #151515;
 }
 
-.float-whatsapp {
+.contact-whatsapp {
   background: #25d366;
 }
